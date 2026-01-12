@@ -1,0 +1,1 @@
+<h1>Predict Result</h1><form method='post'>{% csrf_token %}Math:<input name='math'><br>Science:<input name='science'><br>English:<input name='english'><br>Attendance:<input name='attendance'><br><button>Predict</button></form>{% if prediction %}<h2>{{prediction}}</h2>{% endif %}
